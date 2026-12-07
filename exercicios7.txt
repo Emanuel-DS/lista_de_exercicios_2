@@ -1,0 +1,17 @@
+using System;
+
+class Exercicio7
+{
+    static void Main()
+    {
+        for (int i = 1; i <= 100; i++)
+        {
+            Console.Write(i);
+            if (i % 10 == 0)
+            {
+                Console.Write(" - múltiplo de 10");
+            }
+            Console.WriteLine();
+        }
+    }
+}
